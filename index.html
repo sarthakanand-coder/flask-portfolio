@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarthak Anand | Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+        }
+
+        nav {
+            background: #1e293b;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 15px;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        header {
+            text-align: center;
+            padding: 90px 20px;
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+        }
+
+        h1 {
+            font-size: 42px;
+            color: #38bdf8;
+        }
+
+        h2 {
+            color: #38bdf8;
+        }
+
+        p {
+            line-height: 1.7;
+        }
+
+        section {
+            max-width: 950px;
+            margin: auto;
+            padding: 35px 20px;
+            scroll-margin-top: 90px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 24px;
+            border-radius: 14px;
+            margin: 15px 0;
+            box-shadow: 0 4px 12px #080e19;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background: #334155;
+            padding: 12px 20px;
+            border-radius: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #38bdf8;
+            color: #101827;
+            padding: 12px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #7dd3fc;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e293b;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <header id="home">
+        <h1>Hello, I'm Sarthak Anand</h1>
+        <h2>MCA Student | Python Developer</h2>
+        <p>Welcome to my personal portfolio website.</p>
+        <a class="btn" href="#projects">View Projects</a>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="card">
+            <p>
+                I am pursuing MCA from Manipal University Jaipur
+                (2026 - 2028). I am a fresher interested in
+                software development and web technologies.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="card skills">
+            <span class="skill">Python</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Flask</span>
+            <span class="skill">SQLite</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>Built using Python, Flask, HTML and CSS.</p>
+            <a class="btn" href="{{ url_for('projects') }}">
+                Open Projects Page
+            </a>
+        </div>
+    </section>
+
+    <section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="card">
+        <p>Interested in web development and software projects.</p>
+        <p>Feel free to contact me for opportunities.</p>
+
+        <a class="btn" href="mailto:your-email@example.com">
+            Send Email
+        </a>
+    </div>
+</section>
+
+    <footer>
+        <p>&copy; 2026 Sarthak Anand | Portfolio</p>
+    </footer>
+</body>
+</html>
